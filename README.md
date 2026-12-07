@@ -1,75 +1,91 @@
-# React + TypeScript + Vite
+# Reflex Arena 🎯
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**A browser-based reaction training game to test your speed, accuracy, focus, and consistency.**
 
-Currently, two official plugins are available:
+Reflex Arena is an interactive reaction game built with React and TypeScript. It offers four different game modes, performance tracking, and personal best records to help players measure their progress.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🎮 Game Modes
 
-## React Compiler
+- **Classic:** Test your reaction speed with standard target challenges.
+- **Blitz:** Take on a faster-paced reaction challenge.
+- **Precision:** Focus on accuracy and controlled reactions.
+- **Sequence:** Test your ability to respond to patterns in the correct order.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- Four different gameplay modes
+- Live score and accuracy tracking
+- Reaction time measurement
+- Fastest and average reaction time statistics
+- Combo tracking
+- Personal best records
+- Browser-based gameplay
+- Local storage for saving records between sessions
+- Responsive user interface
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Built With
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- React
+- TypeScript
+- Vite
+- JavaScript
+- HTML5
+- CSS
+- Lucide React
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🚀 Run Locally
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Make sure you have Node.js and npm installed.
 
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/asingh58195-design/reflex-arena.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd reflex-arena
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## 🏗️ Production Build
+
+To create a production build:
+
+```bash
+npm run build
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## 💡 Inspiration
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+The idea behind Reflex Arena was to make reaction-speed testing more engaging and measurable. Instead of a single reaction test, the project offers multiple modes so players can challenge different aspects of their reflexes.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🧠 Challenges & Learning
 
-```
+Building this project involved working with game logic, timers, reaction-time calculations, state management, browser storage, and responsive interface design. It also provided practical experience with React, TypeScript, and modern frontend development.
+
+## 🔮 What's Next
+
+- Further improve the mobile experience
+- Add more reaction challenges
+- Enhance performance statistics
+- Introduce additional gameplay features
+
+---
+
+**Created for the Cloud9 × JetBrains: Sky's the Limit Hackathon 2026.**
